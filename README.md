@@ -11,4 +11,4 @@ Yazılım ekibinin teknik dökümantasyon, kural analizi ve sistem şemalarını
 - **Sponsor Deck:** Yazılım ekibinin vizyonunu anlatan sunum dökümanları.
 - **Meeting Notes:** Haftalık teknik toplantı raporları.
 
-> *"Mühendislik, sadece kod yazmak değil; doğru dökümantasyonla sürdürülebilir sistemler kurmaktır."*
+
